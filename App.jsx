@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-const API = import.meta.env.VITE_API_BASE_URL || "";
+const API = "https://document-summarizer-backend-swart.vercel.app";
 
 export default function App() {
   const [file, setFile] = useState(null);
